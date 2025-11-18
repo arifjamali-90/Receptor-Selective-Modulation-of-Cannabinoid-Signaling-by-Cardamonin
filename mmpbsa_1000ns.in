@@ -1,0 +1,22 @@
+# MMPBSA input: Protein–Ligand, PB model, ~1 frame/ns over 0–1000 ns
+# Frames follow your second file: startframe=1, endframe=10000, interval=10
+
+&general
+  sys_name="Prot-Lig",
+  startframe=1,
+  endframe=10000,
+  interval=10,
+  PBRadii=7,
+  verbose=1,
+/
+
+&pb
+  istrng=0.150,
+  fillratio=4.0,
+  radiopt=0,
+/
+
+&decomp
+  idecomp=1,
+/
+
